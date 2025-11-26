@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipe Data Objek</title>
+</head>
+<body>
+    <script>
+        //Null itu tidak memiliki nilai atau nilai kosong
+        //objek yaitu yang memiliki properti (objek variabel)
+        var a;
+        a = null;
+        var b = null;
+
+        console.log(a);
+        console.log(b);
+        console.log(typeof a);
+
+        var sepatu = {
+            namaProduk1  : "Adidas",
+            namaProduk2  : "37",
+            namaproduk   : "putih",
+            Harga: function (){
+                alert(`Nama: ${this.namaProduk1} ukuran: ${this.namaProduk2} warna: ${this.namaProduk}`);
+            }
+        };
+        sepatu.Harga();
+    </script>
+</body>
+</html>
